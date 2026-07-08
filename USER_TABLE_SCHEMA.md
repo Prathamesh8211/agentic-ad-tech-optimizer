@@ -1,0 +1,14 @@
+user_id
+session_id
+ad_reference_id
+timestamp
+user_age
+user_gender
+device_type
+platform_source
+watch_duration
+user_clicked
+hour_of_day
+day_of_week
+city
+country
