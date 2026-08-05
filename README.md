@@ -291,7 +291,7 @@ The Streamlit dashboard provides
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/agentic-ad-tech-optimizer.git
+git clone https://github.com/Prathamesh8211/agentic-ad-tech-optimizer.git
 ```
 
 Move into the project
@@ -378,20 +378,6 @@ Launch Streamlit
 ```bash
 streamlit run streamlit_app.py
 ```
-
----
-
-# 📷 Screenshots
-
-Add screenshots of
-
-- Dashboard
-- Purchase Prediction
-- Agent Recommendation
-- Analytics
-- Grafana Dashboard
-
----
 
 #  Future Improvements
 
